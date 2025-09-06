@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+    padding: 2px;
+    margin: 5px;
+  }
+ h2{
+  text-align: center;
+ }
+  
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+       
+  th, td {
+    text-align: center;
+  }
+  .total{
+      margin-left: 50%;
+  }

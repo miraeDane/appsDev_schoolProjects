@@ -1,0 +1,36 @@
+<h2>Kape Cake House Ordering System</h2>
+<div class="row">
+    <div class="column">
+    <table>
+        <tr style="height: 20%  ">
+            <th si>Cake</th>  
+        </tr>
+        <tr style="height: 20%" >
+            <td>
+                <select multiple id="cakes" onchange="displayMenu()" style="width: 100%" size="7%" > 
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <th>Coffee</th>
+        </tr>
+        <tr>
+            <td>
+                <select multiple id="coffee" onchange="displayDrink()" style="width: 100%" size="7%"> 
+                </select>
+            </td>
+        </tr>
+    </table>
+</div> 
+<div class="column1">
+    <table>
+        <th style="width: 200px">Item</th>
+        <th style="width: 100px">Qty</th>
+        <th style="width: 200px">Price</th>
+        <th style="width: 100px">Amount</th>  
+       <tbody id="table-body">
+      </tbody>
+</table>
+</div>
+</div>
+<div class="total">Total Amount: <span id="total-amount"></span></div>
